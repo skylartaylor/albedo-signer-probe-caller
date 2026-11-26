@@ -1,0 +1,11 @@
+name: Probe 6 caller environment to remote composite
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    environment: release
+    steps:
+      - name: Invoke composite probe
+        uses: skylartaylor/albedo-signer-probe-callee/.github/actions/probe@main
+        env:
+          PROBE_SECRET: ${{ secrets.DUMMY_ENV_SECRET }}

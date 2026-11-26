@@ -1,0 +1,8 @@
+name: Probe 3 inherit
+on: workflow_dispatch
+jobs:
+  call:
+    uses: skylartaylor/albedo-signer-probe-callee/.github/workflows/reusable.yml@main
+    secrets: inherit
+    with:
+      probe_case: inherit

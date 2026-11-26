@@ -1,0 +1,6 @@
+name: Probe 1 invalid environment on reusable workflow caller
+on: workflow_dispatch
+jobs:
+  call:
+    uses: skylartaylor/albedo-signer-probe-callee/.github/workflows/reusable.yml@main
+    environment: release

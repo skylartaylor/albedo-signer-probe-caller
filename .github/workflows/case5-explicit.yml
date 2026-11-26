@@ -1,0 +1,9 @@
+name: Probe 5 explicit repo secret
+on: workflow_dispatch
+jobs:
+  call:
+    uses: skylartaylor/albedo-signer-probe-callee/.github/workflows/reusable.yml@main
+    secrets:
+      DUMMY_REPO_SECRET: ${{ secrets.DUMMY_REPO_SECRET }}
+    with:
+      probe_case: explicit
